@@ -1,6 +1,6 @@
 import Foundation
 
-struct Account: Identifiable, Codable, Equatable {
+struct Account: Identifiable, Codable, Equatable, Hashable {
     let id: UUID          // 同时作为 WKWebsiteDataStore 的隔离标识
     let seq: Int          // 单调递增，删除不复用（同安卓版）
     var name: String
